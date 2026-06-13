@@ -1,0 +1,8 @@
+# Godot generated cache — safe to exclude, regenerated on project open
+.godot/
+
+# macOS metadata
+.DS_Store
+
+# Godot UID sidecar files (regenerated automatically)
+*.uid
